@@ -5,3 +5,5 @@
 * lime
 * salt
 
+# Added instructions
+Mix all together
